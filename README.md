@@ -1,0 +1,3 @@
+# -Criando-um-Dashboard-de-Vendas-do-Xbox-com-Excel
+Dashboard criado no Excel com base em dados organizados e padronizados. Foram usadas fórmulas automáticas, validações de dados e formatação para facilitar o controle, a análise e a visualização das informações de forma prática e confiável.
+O Dashboard foi desenvolvido no Excel a partir da organização e consolidação dos dados em uma base estruturada, utilizando colunas padronizadas para facilitar o controle e a análise das informações. Foram aplicadas fórmulas para automatizar cálculos, validações de dados para reduzir erros de preenchimento e formatações que melhoram a visualização dos resultados. O objetivo foi tornar o acompanhamento das informações mais claro, prático e confiável.
